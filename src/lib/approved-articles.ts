@@ -541,7 +541,7 @@ export const approvedResourceArticles: ResourceArticle[] = [
     "takeaway": "People usually search for build a hot sauce tasting flight without overdoing it after a real decision has become harder than expected. The risk is not merely choosing the wrong tactic. A rushed choice can waste time, hide a constraint, or create a safety, access, cost, or workflow problem that appears later. This guide is for readers who want a defensible next step without pretending that one recommendation fits every situation."
   },
   {
-    "title": "What Are Spicy Sauces",
+    "title": "What Are Spicy Sauces? Types, Flavors, and Food Pairings",
     "slug": "what-are-spicy-sauces",
     "publishDate": "2026-07-28",
     "publishAt": "2026-07-28T09:00:00-04:00",
@@ -553,510 +553,139 @@ export const approvedResourceArticles: ResourceArticle[] = [
     ],
     "sections": [
       {
-        "heading": "Start here",
+        "heading": "What counts as a spicy sauce?",
         "body": [
           {
-            "text": "A professional what are spicy sauces workflow makes uncertainty visible. It gives the person doing the work a sequence, a stopping rule, and a record that can be reviewed later. A good spicy-food plan protects flavor, food safety, and everyone’s individual tolerance.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
+            "text": "A spicy sauce is a condiment or cooking sauce that adds heat along with other flavors. Many use chili peppers; the finished sauce may also taste tangy, sweet, smoky, garlicky, or savory. Hot sauce is one part of this broader group. A sweet chili dipping sauce and a thin pepper sauce can both be spicy while doing very different jobs on a plate.",
+            "sourceIds": []
           },
           {
-            "text": "This guide answers the decision implied by What Are Spicy Sauces. It shows what to verify, how to make a representative test, and how to recognize a limit before a confident recommendation becomes an avoidable problem.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
+            "text": "Choose by the food you want to improve. A thin sauce spreads through a bowl of soup, a thick sauce clings to a sandwich, and chili crisp adds crunchy pieces as well as oil. Texture and flavor are useful starting points before comparing heat labels.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Five styles you will see on the shelf",
+        "body": [
+          {
+            "text": "Vinegar-forward pepper sauce is usually pourable and tangy. It works as a finishing condiment for eggs, beans, tacos, and soups when you want acidity alongside pepper flavor.",
+            "sourceIds": []
           },
           {
-            "text": "By Mitch Russo · Updated 2026-07-28",
+            "text": "Pepper mash and fermented hot sauces emphasize the pepper mixture, sometimes with garlic, fruit, or spices. Recipes vary widely: read the ingredient list rather than assuming every fermented sauce tastes alike.",
+            "sourceIds": []
+          },
+          {
+            "text": "Sweet chili sauce combines sweetness with chili flavor in a thicker dipping or glazing sauce. Try it where you want a sweet contrast, such as spring rolls or a rice bowl. Compare sugar information if that matters to your meal.",
+            "sourceIds": []
+          },
+          {
+            "text": "Chili oil carries pepper flavor in an oil base. Chili crisp adds textured solids, which may include garlic, onion, seeds, or other ingredients. These are useful finishes for noodles, vegetables, and eggs; check each jar for its actual ingredients.",
+            "sourceIds": []
+          },
+          {
+            "text": "Spicy barbecue and wing sauces are designed to coat food. Some are sweet or smoky; others emphasize tang and pepper. Consider whether you need a glaze for cooking or a sauce to add after the food is prepared.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Heat and flavor answer different questions",
+        "body": [
+          {
+            "text": "A pepper name tells you something about the recipe, but it does not specify the strength of every finished bottle. The amount of pepper, other ingredients, and serving amount all affect the comparison. Two sauces using the same pepper can taste very different.",
+            "sourceIds": []
+          },
+          {
+            "text": "For an unfamiliar bottle, follow its serving directions and start with a small amount on food. You do not need to taste a sauce undiluted or finish a challenge to decide whether you like it. Let each person choose whether and how much to try.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Read the label before buying or serving",
+        "body": [
+          {
+            "text": "Read the full ingredient list and allergen information on the actual package, even when you have bought the product before. Spicy sauces and chili crisps can contain ingredients that are not obvious from their names. The FDA advises consumers to always read food labels; a heat rating is not an allergen check.",
             "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
+              "editorial-36ef8df20e6958"
             ]
           }
         ]
       },
       {
-        "heading": "At a glance: the decision path",
+        "heading": "Choose one sauce for one meal",
         "body": [
           {
-            "text": "1. State the reader's decision and desired outcome for “What Are Spicy Sauces”.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
+            "text": "For tacos or beans, consider a pourable pepper sauce if you want tang without much extra texture. For noodles, compare a smooth chili oil with a crisp if you want crunchy pieces. For a dipping plate, choose a thicker sauce that stays on the food.",
+            "sourceIds": []
           },
           {
-            "text": "2. Separate chile heat from acid, salt, sweetness, smoke, fermentation, and texture, with special attention to spicy.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "3. Compare products in the same measured serving rather than an uncontrolled pour, with special attention to sauces.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "4. Read the full ingredient and allergen statement before tasting, with special attention to spicy.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "5. Judge the complete bite with food instead of treating heat alone as quality, with special attention to sauces.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "6. Record the result, unresolved risk, and next review date.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, start at checkpoint one even if a later checkpoint appears more interesting. This comparison, recommendation, tutorial, or explainer is useful only when the reader can see its evidence chain.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
+            "text": "If you are buying a gift, ask what the recipient already enjoys. Someone who likes savory sauces for cooking may get more use from one familiar style than a set built around extreme heat. Compare bottle size, ingredient information, and intended use before choosing a pack.",
+            "sourceIds": []
           }
         ]
       },
       {
-        "heading": "What this article must help you decide",
+        "heading": "Common questions",
         "body": [
           {
-            "text": "The practical question is not whether what are spicy sauces is a popular search. It is whether the idea fits a particular person, material, environment, business, photograph, food, child, or mobility need. Write the intended result and one unacceptable result before evaluating the options.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
+            "text": "Is every hot sauce extremely spicy? No. Hot sauces cover a wide range of heat levels. Look for the maker’s description and serving directions, then choose a style you already enjoy as a starting point.",
+            "sourceIds": []
           },
           {
-            "text": "The evidence packet for What Are Spicy Sauces is the complete ingredient label, serving size, preparation method, storage history, and each guest’s stated limits. Some items will be controlling requirements; others will be preferences. Mark the difference. If a missing fact could reverse this decision or create an allergen uncertainty, unsafe storage, escalating irritation, or heat that obscures flavor, it must be resolved before the recommendation advances.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "A complete evidence-led walkthrough",
-        "body": [
-          {
-            "text": "Checkpoint 1: State the reader's decision and desired outcome for “What Are Spicy Sauces”.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
+            "text": "Are chili crisp and hot sauce interchangeable? Sometimes, but they change a dish differently. Crisp adds oil and solids; a thin hot sauce may add more acidity and less texture. Add either gradually and taste the complete dish.",
+            "sourceIds": []
           },
           {
-            "text": "Before performing this step, say the plan aloud: state the reader's decision and desired outcome for “What Are Spicy Sauces”. Name the expected change, the maximum exposure or effort, and the stop signal. This short briefing matters because what are spicy sauces can drift when people improvise without noticing that the original conditions changed. Apply this checkpoint to What Are Spicy Sauces, not to the topic cluster in the abstract.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, save a short note containing product, ingredients, amount, food pairing, storage condition, and guest feedback. That note is the evidence for checkpoint 1; completion without evidence is only an assumption.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Checkpoint 2: Separate chile heat from acid, salt, sweetness, smoke, fermentation, and texture, with special attention to spicy.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Close the loop after you separate chile heat from acid, salt, sweetness, smoke, fermentation, and texture, with special attention to spicy. Record the actual outcome, including friction and near misses, rather than only marking the task complete. Use that result to revise the next what are spicy sauces attempt while the details are still fresh. Apply this checkpoint to What Are Spicy Sauces, not to the topic cluster in the abstract.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, save a short note containing product, ingredients, amount, food pairing, storage condition, and guest feedback. That note is the evidence for checkpoint 2; completion without evidence is only an assumption.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Checkpoint 3: Compare products in the same measured serving rather than an uncontrolled pour, with special attention to sauces.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Use a two-person check when the consequence is meaningful. One person should compare products in the same measured serving rather than an uncontrolled pour, with special attention to sauces; the other should compare the action with the complete ingredient label, serving size, preparation method, storage history, and each guest’s stated limits. The second check is not bureaucracy—it catches a mismatch while the work is still reversible. Apply this checkpoint to What Are Spicy Sauces, not to the topic cluster in the abstract.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, save a short note containing product, ingredients, amount, food pairing, storage condition, and guest feedback. That note is the evidence for checkpoint 3; completion without evidence is only an assumption.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Checkpoint 4: Read the full ingredient and allergen statement before tasting, with special attention to spicy.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Use a two-person check when the consequence is meaningful. One person should read the full ingredient and allergen statement before tasting, with special attention to spicy; the other should compare the action with the complete ingredient label, serving size, preparation method, storage history, and each guest’s stated limits. The second check is not bureaucracy—it catches a mismatch while the work is still reversible. Apply this checkpoint to What Are Spicy Sauces, not to the topic cluster in the abstract.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, save a short note containing product, ingredients, amount, food pairing, storage condition, and guest feedback. That note is the evidence for checkpoint 4; completion without evidence is only an assumption.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Checkpoint 5: Judge the complete bite with food instead of treating heat alone as quality, with special attention to sauces.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Ask what would make this action wrong in the present setting, then judge the complete bite with food instead of treating heat alone as quality, with special attention to sauces. Compare the answer with the complete ingredient label, serving size, preparation method, storage history, and each guest’s stated limits. This counter-check is especially valuable when a familiar method is being reused with a different person, product, location, or workload. Apply this checkpoint to What Are Spicy Sauces, not to the topic cluster in the abstract.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, save a short note containing product, ingredients, amount, food pairing, storage condition, and guest feedback. That note is the evidence for checkpoint 5; completion without evidence is only an assumption.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Checkpoint 6: Record the result, unresolved risk, and next review date.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Practice this step on one measured taste served with neutral food: record the result, unresolved risk, and next review date. Change one variable, keep the other conditions stable, and inspect the result before expanding the scope. A small test is useful only when it represents the difficult condition that the full workflow must handle. Apply this checkpoint to What Are Spicy Sauces, not to the topic cluster in the abstract.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, save a short note containing product, ingredients, amount, food pairing, storage condition, and guest feedback. That note is the evidence for checkpoint 6; completion without evidence is only an assumption.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "A representative scenario to test",
-        "body": [
-          {
-            "text": "Write a short before-and-after scenario that another person can challenge. For what are spicy sauces, begin with state the reader's decision and desired outcome for “What Are Spicy Sauces”. Then use one measured taste served with neutral food to see whether you can compare products in the same measured serving rather than an uncontrolled pour, with special attention to sauces. The attempt ends immediately if an allergen uncertainty, unsafe storage, escalating irritation, or heat that obscures flavor appears. A passing result must still show that the final checkpoint—record the result, unresolved risk, and next review date—is practical for normal use.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Record the baseline before testing What Are Spicy Sauces. Make it observable and short enough to collect again. Do not improve the conditions merely to obtain a passing result; the purpose is to learn whether this advice survives its actual setting.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Failure signals and recovery",
-        "body": [
-          {
-            "text": "Treat the following conditions as evidence that the plan needs revision.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• The article's promise is broader than the evidence available for what are spicy sauces.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• The test avoids the real constraint described by spicy sauces guide.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• The method continues after an allergen uncertainty, unsafe storage, escalating irritation, or heat that obscures flavor is observed.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• The conclusion cannot be reconstructed from product, ingredients, amount, food pairing, storage condition, and guest feedback.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• No one has accepted ownership for record the result, unresolved risk, and next review date.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "When one of these What Are Spicy Sauces signals appears, stop the active step, protect the people and property involved, and preserve the evidence. Return to the earliest failed checkpoint. Change one variable or obtain the missing qualified guidance before another bounded test.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Boundaries, cautions, and source checks",
-        "body": [
-          {
-            "text": "For this What Are Spicy Sauces review: Food and tolerance caution: check every ingredient label for allergen and cross-contact warnings, keep perishable foods within safe time and temperature limits, and never pressure someone to exceed their stated heat tolerance. Capsaicin can irritate skin, eyes, and the digestive tract. People with medical concerns should seek individualized clinical guidance; urgent symptoms require prompt help.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Use these authoritative pages as starting points:",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• FDA food-allergen guidance",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• USDA food-storage guidance",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• Poison Control capsaicin guidance",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, check each source's publication date, jurisdiction, model, audience, and scope. A general official page may establish the baseline while the relevant manufacturer, land manager, clinician, attorney, tax adviser, supplier, accreditor, or other qualified professional resolves the exact case.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Your next 20 minutes",
-        "body": [
-          {
-            "text": "Write the result promised by What Are Spicy Sauces in one measurable sentence. Complete the first checkpoint and gather one item from the evidence packet. If the high-consequence facts are clear, prepare one measured taste served with neutral food; otherwise send one focused question to the person or authority who can resolve the blocker.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "The goal for What Are Spicy Sauces is a defensible next action, not artificial momentum. End the session by naming the host or cook controlling the serving as the owner and recording the first review date.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Related guides",
-        "body": [
-          {
-            "text": "• hot-sauce tasting-flight guide",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• ingredient-label checklist",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "• spicy-food resource library",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "FAQ",
-        "body": [
-          {
-            "text": "What is the first fact to verify for What Are Spicy Sauces?.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Start with this checkpoint: state the reader's decision and desired outcome for “What Are Spicy Sauces”. It defines the scope of the answer and prevents a general claim from being applied to the wrong setting.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "What makes the evidence strong enough to continue?.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "For What Are Spicy Sauces, the evidence should describe the real setting and include product, ingredients, amount, food pairing, storage condition, and guest feedback. It should also show that an allergen uncertainty, unsafe storage, escalating irritation, or heat that obscures flavor has not been ignored or averaged against convenience.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "What should happen after the first test?.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
-          },
-          {
-            "text": "Compare the What Are Spicy Sauces result with its original success condition. Decide whether to adopt the method, revise one variable, seek qualified guidance, or stop. Then complete the final checkpoint: record the result, unresolved risk, and next review date.",
-            "sourceIds": [
-              "poison-control-capsaicin",
-              "fda-food-allergies",
-              "cdc-food-safety"
-            ]
+            "text": "Does every sauce need refrigeration? Follow the storage instructions on its package, including directions after opening. Do not assume that one bottle’s instructions apply to another recipe.",
+            "sourceIds": []
           }
         ]
       }
     ],
     "sourceIds": [
-      "poison-control-capsaicin",
-      "fda-food-allergies",
-      "cdc-food-safety"
+      "editorial-36ef8df20e6958"
     ],
-    "takeaway": "A professional what are spicy sauces workflow makes uncertainty visible. It gives the person doing the work a sequence, a stopping rule, and a record that can be reviewed later. A good spicy-food plan protects flavor, food safety, and everyone’s individual tolerance."
+    "takeaway": "Choose a spicy sauce by its flavor, texture, and role in your meal. Check the actual label, follow serving and storage directions, and let heat remain a preference rather than a challenge.",
+    "seoTitle": "What Are Spicy Sauces? A Guide to Styles and Uses",
+    "imageAlt": "Guide to spicy sauce styles and food pairings",
+    "table": {
+      "caption": "Match the sauce to the job",
+      "columns": [
+        "Style",
+        "What it adds",
+        "A useful starting point"
+      ],
+      "rows": [
+        [
+          "Vinegar-forward hot sauce",
+          "Tang and pepper flavor",
+          "Eggs, beans, tacos"
+        ],
+        [
+          "Pepper mash sauce",
+          "Pepper body; recipe-dependent flavor",
+          "Bowls and finishing sauces"
+        ],
+        [
+          "Sweet chili sauce",
+          "Sweetness and a thicker coating",
+          "Dips and glazes"
+        ],
+        [
+          "Chili crisp",
+          "Oil and crunchy solids",
+          "Noodles and vegetables"
+        ],
+        [
+          "Spicy BBQ or wing sauce",
+          "A coating for the food",
+          "Wings and grilled dishes"
+        ]
+      ]
+    }
   },
   {
     "title": "5 Types of Sauces Explained",

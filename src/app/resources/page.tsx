@@ -123,8 +123,8 @@ export default async function ResourcesPage({ searchParams }: ResourcesPageProps
             Helpful articles for heat seekers comparing hot sauce, spicy ramen, chili crisp, BBQ heat, party tasting gear, and safer serving ideas.
           </h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-[#40514b]">
-            This section starts with the keyword plan, then releases one new article every weekday:
-            with the first guide live now and the rest scheduled for weekdays through the next month.
+            Compare sauce styles, plan a tasting, and find food pairings for the heat you enjoy.
+            New to the shelf? Start with our <Link href="/resources/what-are-spicy-sauces" className="font-bold underline">guide to spicy sauces</Link> for the differences between hot sauce, chili crisp, and sweet chili sauce.
           </p>
           <form action="/resources" className="mt-8 flex max-w-2xl flex-col gap-3 rounded-lg border border-[#cbd8cf] bg-white p-3 shadow-sm sm:flex-row">
             <label className="sr-only" htmlFor="resource-search">Search Flamathon resources</label>

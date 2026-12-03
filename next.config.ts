@@ -26,6 +26,15 @@ const contentSecurityPolicy = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    // Legacy pages with clear equivalents on the rebuilt site.
+    // Unknown retired pages and old deployment assets remain genuine 404s.
+    return [
+      { source: "/home-top", destination: "/", permanent: true },
+      { source: "/about-us", destination: "/about", permanent: true },
+      { source: "/contact-us", destination: "/contact", permanent: true },
+    ];
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     qualities: [75, 82],

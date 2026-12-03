@@ -4,6 +4,7 @@ import { approvedResourceArticles } from "../src/lib/approved-articles";
 const routes = [
   "/",
   "/resources",
+  "/resources/what-are-spicy-sauces",
   "/resources/how-to-host-a-hot-sauce-challenge-safely",
   "/resources/topics/ghost-pepper-sauces",
   "/best/best-ghost-pepper-sauces",
@@ -14,6 +15,16 @@ const routes = [
   "/terms-and-conditions",
   "/amazon-disclosure",
 ];
+
+test("legacy pages redirect without masking unrelated missing content", async ({ request }) => {
+  for (const [source, destination] of [["/home-top", "/"], ["/about-us", "/about"], ["/contact-us", "/contact"]]) {
+    const response = await request.get(source, { maxRedirects: 0 });
+    expect(response.status()).toBe(308);
+    expect(new URL(response.headers().location, "http://127.0.0.1:3004").pathname).toBe(destination);
+    expect((await request.get(`${source}/`)).status()).toBe(200);
+  }
+  expect((await request.get("/process-map/")).status()).toBe(404);
+});
 
 test("scheduled resource metadata remains unique and complete", () => {
   const seoTitles = approvedResourceArticles.map((article) => article.seoTitle ?? article.title);
