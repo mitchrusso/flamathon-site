@@ -1,7 +1,18 @@
 const siteUrl = "https://flameathon.com";
-const key = "3f6e9a20c7b54d18a46f0e9d2c81b735";
+
+function getIndexNowKey() {
+  const key = process.env.INDEXNOW_KEY?.trim();
+  if (!key) {
+    throw new Error("INDEXNOW_KEY is required to submit URLs to IndexNow");
+  }
+  if (!/^[A-Za-z0-9-]{8,128}$/.test(key)) {
+    throw new Error("INDEXNOW_KEY must be 8-128 letters, numbers, or hyphens");
+  }
+  return key;
+}
 
 async function main() {
+  const key = getIndexNowKey();
   const sitemapUrl = `${siteUrl}/sitemap.xml`;
   const sitemap = await fetch(sitemapUrl).then((response) => {
     if (!response.ok) throw new Error(`Could not fetch ${sitemapUrl}: ${response.status}`);
